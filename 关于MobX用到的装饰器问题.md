@@ -38,7 +38,8 @@ npm install --save-dev babel-plugin-transform-decorators-legacy
    
 我没有装babel-preset-stage-0，所以可能stage-0无效，也可能是图4中的babel-preset-react-app已经包含了stage-0的功能。
    
-关于stage-0，stage-2，这里有篇文章进行讲解。[如何区分Babel中的stage-0,stage-1,stage-2以及stage-3（一）](http://www.cnblogs.com/chris-oil/p/5717544.html)   
+关于stage-0，stage-2，这里有篇文章进行讲解。  
+[如何区分Babel中的stage-0,stage-1,stage-2以及stage-3（一）](http://www.cnblogs.com/chris-oil/p/5717544.html)     
    
 stage0包含stage-1 stage-2 stage-3，而stage-2已经移除了装饰器的支持，如图5   
    
