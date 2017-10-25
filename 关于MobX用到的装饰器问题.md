@@ -18,9 +18,9 @@
   
 图2  
    
-发现没有效果。。而且还报错。。如图2-2   
+发现没有效果。。而且还报错。。如图3   
    
-图2-2   
+图3   
   
 后来尝试使用transform-decorators-legacy。
   
@@ -28,11 +28,9 @@
 
 npm install --save-dev babel-plugin-transform-decorators-legacy  
   
-在webpack.config.js中的js加载器中增加plugins，如图3
+在webpack.config.js中的js加载器中增加plugins
   
-图3   
-   
-但还是报错了，删掉stage-0就可以了。  
+但还是报图3的错，删掉stage-0就可以了。  
   
 完整配置如图4  
   
