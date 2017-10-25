@@ -8,7 +8,11 @@
   
 在朋友帮助下，得知是编译的问题，与vscode无关。  
   
-编译的话，就涉及webpack配置了。  
+编译的话，就涉及webpack配置了。   
+   
+由于是create-react-app脚手架，需要找到react-scripts然后找到webpack.config.js，如图1-1  
+  
+图1-1     
   
 一开始尝试在webpack.config.js中添加stage-0，如图2  
   
