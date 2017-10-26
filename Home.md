@@ -1,5 +1,8 @@
 Welcome to the react-game-center wiki!    
    
-http://taobaofed.org/blog/2017/03/16/javascript-functional-programing/   
+手贱，本来打算改一个commit message的首字母为大写而已，结果导致该commit到最新commit全部进行伪合并，导致今天(2017.10.26)一下子多了15个commits。。。最讨厌这种错乱commit记录。。。
+   
+node-sass需要用npm install node-sass --save来再装一次   
+login.scss和loading.scss文件没有上传   
    
 [react.js 教程之 create-react-app 命令行工具系统讲解](http://www.cnblogs.com/ye-hcj/p/7191153.html)
