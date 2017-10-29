@@ -1,6 +1,6 @@
 Welcome to the react-game-center wiki!    
    
-手贱，本来打算改一个commit message的首字母为大写而已，结果导致该commit到最新commit全部进行伪合并，导致今天(2017.10.26)一下子多了15个commits。。。最讨厌这种错乱commit记录。。。
+手贱，本来打算改一个commit message的首字母为大写而已，结果导致该commit到最新commit全部进行伪合并，导致今天(2017.10.26)一下子多了15个commits。。。最讨厌这种错乱commit记录。。。git rebase真的不要随便用。。
    
 node-sass需要用npm install node-sass --save来再装一次(这里可以选择先npm uninstall node-sass将其从devxxx去掉，再npm install node-sass安装到dependence里，这样下次应该就不用再额外安装了。)   
 login.scss和loading.scss文件没有上传   
