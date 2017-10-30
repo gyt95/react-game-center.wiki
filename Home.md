@@ -6,3 +6,5 @@ node-sass需要用npm install node-sass --save来再装一次(这里可以选择
 login.scss和loading.scss文件没有上传   
    
 [react.js 教程之 create-react-app 命令行工具系统讲解](http://www.cnblogs.com/ye-hcj/p/7191153.html)
+  
+因为之前用vue的，所以这篇文章要看看。。[Vue 用户的 React 上手小结](https://ewind.us/2017/vue-to-react/)  
