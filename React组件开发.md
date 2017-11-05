@@ -1,4 +1,4 @@
-React提供虚拟DOM，我们可以构造嘴贱，用React.createClass函数实现，或者继承于Component类
+React提供虚拟DOM，我们可以构造组件，用React.createClass函数实现，或者继承于Component类
 ```
 var Hello = React.createClass({
   render() {
