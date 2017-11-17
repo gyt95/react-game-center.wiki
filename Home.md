@@ -17,3 +17,6 @@ react的mixins 和 高阶组件？
   
   
 [ejs模板用法](http://www.360doc.com/content/16/0115/10/597197_528141706.shtml)
+  
+  
+-- save会将我们安装的库文件写入package.json的依赖中,以便其他人打开项目是能够正确安装所需依赖.
