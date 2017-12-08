@@ -23,6 +23,6 @@ this.props是组件的一个对象，用于接收传过来的属性和值，并�
   
   
   
-[解剖react组件的多种写法与演进](http://sinn.boyagirl.com/detail/58db5263c1a5bd0001672ce3)
-这篇写得挺全面，回想学react的历程，写demo时一直写的是createClass，后来终于接受class写法，开始应用在本项目。  
+[解剖react组件的多种写法与演进](http://sinn.boyagirl.com/detail/58db5263c1a5bd0001672ce3)  
+这篇文章写得挺全面，回想学react的历程，写demo时一直写的是createClass，后来终于接受class写法，开始应用在本项目。  
 再后来，终于接受无状态组件写法，又把写法进行了一次优化（commit message为Use SFC writing）
