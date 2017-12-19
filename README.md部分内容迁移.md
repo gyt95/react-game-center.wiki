@@ -28,6 +28,6 @@
 
 > 步骤：npm install json-server -g  
 > 运行：npm run server  
-
-> 11.16初步实现前后端分离开发
-> 11.17开始本项目改为请求后台编写的RESTful API接口来获取后台数据(弃用json-server)
+  
+> 11.16初步实现前后端分离开发  
+> 11.17开始本项目改为请求后台编写的RESTful API接口来获取后台数据(弃用json-server)  
