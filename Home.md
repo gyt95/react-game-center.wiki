@@ -20,3 +20,7 @@ react的mixins 和 高阶组件？
   
   
 -- save会将我们安装的库文件写入package.json的依赖中,以便其他人打开项目是能够正确安装所需依赖.
+  
+  
+  
+灵感来源：http://a.9game.cn/  
