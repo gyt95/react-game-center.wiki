@@ -1,6 +1,6 @@
 Welcome to the react-game-center wiki!    
 
-#### ======   在 98 commits 停留了几个月之后...项目终于在 2018.8.19 破100 commits了!! ======
+#### ======   在 98 commits 停留了几个月之后...项目终于在 2018.8.19 破 100 commits 了!!!! ======
    
    
 #### 其他内容
