@@ -1,4 +1,8 @@
 Welcome to the react-game-center wiki!    
+
+======  
+2018.8.19 项目终于破100 commits了!!在 98 commits 停留了几个月...
+======
    
 手贱，本来打算改一个commit message的首字母为大写而已，结果导致该commit到最新commit全部进行伪合并，导致今天(2017.10.26)一下子多了15个commits。。。最讨厌这种错乱commit记录。。。git rebase真的不要随便用。。
    
